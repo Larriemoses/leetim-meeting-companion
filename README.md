@@ -1,6 +1,13 @@
 # Leetim Meeting Companion
 
-A consent-forward meeting recorder and local live transcriber. The macOS capture adapter is the first implementation; Windows and Linux use the same session/transcript contract with native audio adapters.
+[![macOS](https://github.com/Larriemoses/leetim-meeting-companion/actions/workflows/macos.yml/badge.svg)](https://github.com/Larriemoses/leetim-meeting-companion/actions/workflows/macos.yml)
+[![MIT License](https://img.shields.io/badge/license-MIT-22c55e.svg)](LICENSE)
+
+A consent-forward, local-first meeting recorder and transcription application.
+The macOS adapter is the first implementation; Windows and Linux are planned
+around the same session and transcript contract.
+
+> Development prerelease. Use synthetic or non-confidential audio while testing.
 
 ## Requirements
 
@@ -66,6 +73,22 @@ and Application Support model locations; Settings can override either path.
 - Copy, Markdown export and plain-text export
 - Leetim-branded library and menu-bar experience
 - Markdown transcript export
+- Permission status that does not repeatedly prompt after denial
+- Stable local signing workflow for permission persistence across updates
+- Cross-track echo removal for loudspeaker and played-media recordings
+
+## Privacy
+
+Recordings and transcripts remain in `~/Documents/Leetim Meetings/`. The app
+does not upload them. Recording begins only after a visible user action and an
+explicit confirmation that participants have been informed. Read
+[PRIVACY.md](PRIVACY.md) before deploying or modifying recording behaviour.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Never attach private meeting
+audio or unredacted transcripts to public issues.
 
 ## Cross-platform product
 
@@ -81,3 +104,7 @@ Live transcription uses rolling audio windows with overlap. Text first appears a
 
 Sign with an Apple Developer ID certificate, notarize, and package as a DMG
 before distributing a release to users outside local development.
+
+## Licence
+
+Leetim Meeting Companion is released under the [MIT Licence](LICENSE).
