@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.2.5 — 14 December 2026
+
+- Added a visible re-transcription action for completed meetings.
+- Backed up the current transcript before generating a replacement.
+- Added confirmation showing the active Whisper model.
+
+## 0.2.4 — 13 December 2026
+
+- Added a model picker for installed whisper.cpp models.
+- Added accuracy-first Large V3 Q5 support alongside Turbo Q5.
+- Improved cross-track echo removal and false-interruption detection.
+- Suppressed repeated short acknowledgements and interleaved hallucination loops.
+- Defaulted English business calls to English decoding while retaining an automatic language option.
+
 ## 0.2.3 — 10 December 2026
 
 - Added timestamped caption correction in the meeting library.

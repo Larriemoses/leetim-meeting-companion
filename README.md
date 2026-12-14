@@ -67,11 +67,13 @@ and Application Support model locations; Settings can override either path.
 - Local meeting library
 - Local `whisper.cpp` transcription
 - Automatic Homebrew Whisper and local model discovery
+- Model picker with fast Turbo Q5 and accuracy-first Large V3 Q5 support
 - Nigerian names and places context with a custom vocabulary
 - Timestamped microphone and meeting-audio speaker turns
 - Filler-word and overlap/interruption indicators
 - Conservative decoder-hallucination and repeated-phrase filtering
 - Per-caption correction with an untouched raw transcript for audit
+- One-click re-transcription with an automatic backup of the previous transcript
 - Copy, Markdown export and plain-text export
 - Leetim-branded library and menu-bar experience
 - Markdown transcript export
@@ -101,7 +103,7 @@ See [CROSS_PLATFORM_ARCHITECTURE.md](CROSS_PLATFORM_ARCHITECTURE.md). The produc
 - Linux — PipeWire with PulseAudio fallback
 
 The UI-facing provisional/final transcript contract is implemented. Connecting it
-to rolling Whisper audio windows is the next milestone; version 0.2.3 still
+to rolling Whisper audio windows is the next milestone; version 0.2.5 still
 produces the authoritative transcript after recording stops.
 
 ## Public distribution still required
