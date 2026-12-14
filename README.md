@@ -7,7 +7,19 @@ A consent-forward, local-first meeting recorder and transcription application.
 The macOS adapter is the first implementation; Windows and Linux are planned
 around the same session and transcript contract.
 
-> Development prerelease. Use synthetic or non-confidential audio while testing.
+> **Open-source developer preview.** This is experimental software, not a
+> production transcription service. Use synthetic or non-confidential audio
+> while testing and verify every transcript before relying on it.
+
+![Privacy-safe illustration of the Leetim Meeting Companion library and transcript editor](assets/meeting-companion-preview.svg)
+
+## Project status
+
+The macOS vertical slice works today and is open for testing, focused pull
+requests and forks. Accuracy, live transcription and cross-platform capture are
+active research and engineering areas. See the [roadmap](ROADMAP.md), choose a
+[`good first issue`](https://github.com/Larriemoses/leetim-meeting-companion/labels/good%20first%20issue),
+or review work marked [`help wanted`](https://github.com/Larriemoses/leetim-meeting-companion/labels/help%20wanted).
 
 ## Requirements
 
@@ -93,6 +105,10 @@ explicit confirmation that participants have been informed. Read
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Never attach private meeting
 audio or unredacted transcripts to public issues.
+
+You are welcome to use the project, fork it for your own experiments or
+contribute generally useful improvements upstream. Please open an issue before
+substantial privacy, recording or architecture changes.
 
 ## Cross-platform product
 
