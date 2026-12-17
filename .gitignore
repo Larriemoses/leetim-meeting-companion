@@ -7,7 +7,7 @@ DerivedData/
 *.xccheckout
 *.xcworkspace/xcuserdata/
 *.xcodeproj/xcuserdata/
-Models/
+/Models/
 *.bin
 *.gguf
 *.m4a

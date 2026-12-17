@@ -1,7 +1,9 @@
 # Privacy and recording consent
 
-Leetim Meeting Companion is local-first. Recordings, transcripts and the
-Whisper model remain on the user's computer by default.
+Leetim Meeting Companion is local-first. Recordings, transcripts and local
+transcription models remain on the user's computer by default. When available,
+meeting summaries use Apple Intelligence through Apple's on-device Foundation
+Models framework; Leetim does not send the transcript to its own server.
 
 ## Product rules
 
